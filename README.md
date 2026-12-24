@@ -11,6 +11,7 @@ My daily DSA solutions from LeetCode.
 | [0015-3sum](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0015-3sum/) | Medium |
 | [0053-maximum-subarray](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0152-maximum-product-subarray](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0217-contains-duplicate/) | Easy |
@@ -33,6 +34,7 @@ My daily DSA solutions from LeetCode.
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0152-maximum-product-subarray](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0152-maximum-product-subarray/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
