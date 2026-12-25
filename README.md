@@ -10,6 +10,7 @@ My daily DSA solutions from LeetCode.
 | [0011-container-with-most-water](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0015-3sum/) | Medium |
 | [0053-maximum-subarray](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0053-maximum-subarray/) | Medium |
+| [0056-merge-intervals](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0152-maximum-product-subarray/) | Medium |
@@ -44,6 +45,7 @@ My daily DSA solutions from LeetCode.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0015-3sum/) | Medium |
+| [0056-merge-intervals](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0217-contains-duplicate](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 ## Math
@@ -70,6 +72,7 @@ My daily DSA solutions from LeetCode.
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0056-merge-intervals](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0075-sort-colors/) | Medium |
 ## Bubble Sort
 | Problem Name | Difficulty |
