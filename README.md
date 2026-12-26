@@ -21,6 +21,7 @@ My daily DSA solutions from LeetCode.
 | [0238-product-of-array-except-self](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0283-move-zeroes](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [1572-matrix-diagonal-sum](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/1572-matrix-diagonal-sum/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -83,6 +84,7 @@ My daily DSA solutions from LeetCode.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0054-spiral-matrix/) | Medium |
+| [1572-matrix-diagonal-sum](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/1572-matrix-diagonal-sum/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
