@@ -23,6 +23,7 @@ My daily DSA solutions from LeetCode.
 | [0560-subarray-sum-equals-k](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0867-transpose-matrix](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0867-transpose-matrix/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/1572-matrix-diagonal-sum/) | Easy |
+| [2022-convert-1d-array-into-2d-array](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -87,9 +88,11 @@ My daily DSA solutions from LeetCode.
 | [0054-spiral-matrix](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0054-spiral-matrix/) | Medium |
 | [0867-transpose-matrix](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0867-transpose-matrix/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/1572-matrix-diagonal-sum/) | Easy |
+| [2022-convert-1d-array-into-2d-array](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0054-spiral-matrix/) | Medium |
 | [0867-transpose-matrix](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0867-transpose-matrix/) | Easy |
+| [2022-convert-1d-array-into-2d-array](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
 <!---LeetCode Topics End-->
