@@ -21,6 +21,7 @@ My daily DSA solutions from LeetCode.
 | [0189-rotate-array](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0240-search-a-2d-matrix-ii](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0283-move-zeroes](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0867-transpose-matrix](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0867-transpose-matrix/) | Easy |
@@ -65,6 +66,7 @@ My daily DSA solutions from LeetCode.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0240-search-a-2d-matrix-ii](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -73,6 +75,7 @@ My daily DSA solutions from LeetCode.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0053-maximum-subarray/) | Medium |
+| [0240-search-a-2d-matrix-ii](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -92,6 +95,7 @@ My daily DSA solutions from LeetCode.
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0054-spiral-matrix/) | Medium |
+| [0240-search-a-2d-matrix-ii](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0867-transpose-matrix](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0867-transpose-matrix/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
