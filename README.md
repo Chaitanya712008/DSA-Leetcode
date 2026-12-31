@@ -14,6 +14,7 @@ My daily DSA solutions from LeetCode.
 | [0053-maximum-subarray](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0054-spiral-matrix/) | Medium |
 | [0056-merge-intervals](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0056-merge-intervals/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -32,6 +33,7 @@ My daily DSA solutions from LeetCode.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0001-two-sum/) | Easy |
+| [0073-set-matrix-zeroes](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0217-contains-duplicate](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 ## Two Pointers
@@ -97,6 +99,7 @@ My daily DSA solutions from LeetCode.
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0054-spiral-matrix/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0867-transpose-matrix](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0867-transpose-matrix/) | Easy |
