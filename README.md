@@ -43,6 +43,7 @@ My daily DSA solutions from LeetCode.
 | [0015-3sum](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0015-3sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0075-sort-colors/) | Medium |
+| [0125-valid-palindrome](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0283-move-zeroes/) | Easy |
@@ -119,4 +120,8 @@ My daily DSA solutions from LeetCode.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0042-trapping-rain-water/) | Hard |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0125-valid-palindrome](https://github.com/Chaitanya712008/DSA-Leetcode/tree/main/0125-valid-palindrome/) | Easy |
 <!---LeetCode Topics End-->
